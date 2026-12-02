@@ -38,3 +38,9 @@ pip install -r requirements.txt
 ```
 python preprocessing_pipeline.py
 ```
+
+3. Execute the Jupyter notebook (optional):
+```
+pip install -r requirements.txt
+python run_notebook.py
+```
